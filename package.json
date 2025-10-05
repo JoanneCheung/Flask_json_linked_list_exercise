@@ -1,0 +1,22 @@
+{
+  "name": "linked-list-project",
+  "version": "1.0.0",
+  "description": "A simple singly linked list implementation in JavaScript with Jest tests.",
+  "main": "linked-list.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "coverage": "jest --coverage"
+  },
+  "keywords": [
+    "linked-list",
+    "data-structure",
+    "javascript",
+    "jest"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
